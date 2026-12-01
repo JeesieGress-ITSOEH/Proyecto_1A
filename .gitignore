@@ -1,0 +1,14 @@
+
+# Archivos compilados de Java
+*.class
+
+# Archivos temporales
+*.tmp
+*.log
+
+# Configuración local de NetBeans
+nbproject/private/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
