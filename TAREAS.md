@@ -1,31 +1,88 @@
-# Registro de tareas — proyecto-1a
+<div align="center">
 
-| ID | Rama | Tarea y entregable | Depende de | ResponsableNombre | Usuario deGitHub | RevisorUsuario | Estado | Enlace al PR |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| T01 | organizacion/asignaciones | Crear TAREAS.md, acordar responsables y revisores; incorporar esta guía en docs/. | — | Gress Martinez Ximena Jeesie | JeesieGress-ITSOEH | 260110464-collab | Pendiente | — |
-| T02 | estructura/base | Crear la base de archivos, .gitignore y un index.html mínimo. Definir los espacios de sus secciones. | T01 | Gress Martinez Ximena Jeesie | JeesieGress-ITSOEH | 260110464-collab | Pendiente | — |
-| T03 | web/planteamiento | Completar título, objetivo y problemática en index.html. | T02 | Gress Martinez Ximena Jeesie | JeesieGress-ITSOEH | AlexF4-afk | Pendiente | — |
-| T04 | web/metodologia | Explicar el proceso de análisis, programación, pruebas y colaboración. | T03 | Martin San Roman Alexander | AlexF4-afk | JeesieGress-ITSOEH | Pendiente | — |
-| T05 | web/integrantes | Agregar tabla con nombre, matrícula, correo institucional, foto formal y enlace a la página personal de cada integrante. Subir las fotos. | T04 | Neria Diaz Francisco | FranciscoND521 | 260110464-collab | Pendiente | — |
-| T06 | java/problema-1 | Agregar la solución Java del problema 1 con comentarios. Comprobar compilación y ejecución. | T02 | Cruz Díaz Juan Ignacio | 260110464-collab | FranciscoND521 | Pendiente | — |
-| T07 | docs/problema-1 | Completar el README del problema 1, incluido el ejemplo y las instrucciones reales de ejecución. | T06 | Martin San Roman Alexander | AlexF4-afk | 260110464-collab | Pendiente | — |
-| T08 | pruebas/problema-1 | Calcular y ejecutar diez casos del problema 1; registrar resultados y corregir el programa si corresponde. | T06 | Gress Martinez Ximena Jeesie | JeesieGress-ITSOEH | AlexF4-afk | Pendiente | — |
-| T09 | java/problema-2 | Agregar la solución Java del problema 2 con comentarios. Comprobar compilación y ejecución. | T02 | Neria Diaz Francisco | FranciscoND521 | JeesieGress-ITSOEH | Pendiente | — |
-| T10 | docs/problema-2 | Completar el README del problema 2, incluido el ejemplo y las instrucciones reales de ejecución. | T09 | Cruz Díaz Juan Ignacio | 260110464-collab | FranciscoND521 | Pendiente | — |
-| T11 | pruebas/problema-2 | Calcular y ejecutar diez casos del problema 2; registrar resultados y corregir el programa si corresponde. | T09 | Martin San Roman Alexander | AlexF4-afk | JeesieGress-ITSOEH | Pendiente | — |
-| T12 | web/resultados | Agregar análisis de resultados y conclusión de ambos problemas, sustentados en las pruebas. | T05, T07, T08, T10, T11 | Gress Martinez Ximena Jeesie | JeesieGress-ITSOEH | AlexF4-afk | Pendiente | — |
-| T13 | web/estilos | Completar css/estilos.css, comprobar legibilidad y revisar los enlaces e imágenes de la web. | T12 | Neria Diaz Francisco | FranciscoND521 | 260110464-collab | Pendiente | — |
-| T14 | docs/presentacion | Preparar la presentación final y guardarla en presentacion/. Ensayar una exposición de doce minutos con participación de todos. | T12 | Martin San Roman Alexander | AlexF4-afk | FranciscoND521 | Pendiente | — |
-| T15 | docs/portada-repo | Completar README.md con resumen, integrantes y enlaces a los entregables y al registro de tareas. | T13, T14 | Cruz Díaz Juan Ignacio | 260110464-collab | JeesieGress-ITSOEH | Pendiente | — |
-| T16 | revision/final | Revisar la entrega completa, corregir enlaces o documentación pendientes y registrar la revisión en docs/revision-final.md. | T15 | Gress Martinez Ximena Jeesie | JeesieGress-ITSOEH | 260110464-collab | Pendiente | — |
+### **TECNM**
+**INSTITUTO TECNOLÓGICO SUPERIOR DEL OCCIDENTE DEL ESTADO DE HIDALGO**  
+*INGENIERÍA EN TECNOLOGÍAS DE LA INFORMACIÓN Y COMUNICACIONES*
 
-## Información adicional
+---
 
-- **URL de la web (GitHub Pages del proyecto):** [Pendiente — habilitar tras T13]
-- **Responsable de publicación:** Gress Martinez Ximena Jeesie (`JeesieGress-ITSOEH`)
-- **Distribución de turnos de la exposición (12 minutos en total):**
-  - Turno 1 (Gress Martinez Ximena Jeesie): [3 min — Planteamiento, objetivos y conclusiones]
-  - Turno 2 (Martin San Roman Alexander): [3 min — Metodología y resultados de pruebas]
-  - Turno 3 (Cruz Díaz Juan Ignacio): [3 min — Solución Problema 1 y estructura del repo]
-  - Turno 4 (Neria Diaz Francisco): [3 min — Solución Problema 2 y página web]
-- **Registro de reasignaciones y cambios:** Ninguno hasta el momento.
+# REGISTRO DE TAREAS - PROYECTO INTEGRADOR
+## `proyecto_1A`
+
+</div>
+
+---
+
+### 📋 Datos Generales
+* **Asignatura:** Introducción a las TIC
+* **Académico:** Dr. Francisco Javier Cuadros Romero
+* **Responsable de Publicación:** Cruz Díaz Juan Ignacio (`260110464-collab`)
+* **URL de la Web:** Pendiente *(Se habilitará en T13)*
+* **Exposición:** Alexander Martin San Roman y Ximena Jeesie Gress Martinez
+
+---
+
+### 👥 Integrantes del Equipo
+
+| Matrícula | Nombre Completo | Correo Institucional | Usuario GitHub |
+| :--- | :--- | :--- | :--- |
+| `260110464` | Cruz Díaz Juan Ignacio | 260110464@itsoeh.edu.mx | [@260110464-collab](https://github.com/260110464-collab) |
+| `260110834` | Gress Martinez Ximena Jeesie | 260110834@itsoeh.edu.mx | [@JeesieGress-ITSOEH](https://github.com/JeesieGress-ITSOEH) |
+| `260110364` | Martin San Roman Alexander | 260110364@itsoeh.edu.mx | [@AlexF4-afk](https://github.com/AlexF4-afk) |
+| `260110521` | Neria Diaz Francisco | 260110521@itsoeh.edu.mx | [@FranciscoND521](https://github.com/FranciscoND521) |
+
+---
+
+### 📌 Registro de Asignaciones
+
+| ID | Rama | Responsable | Usuario GitHub | Revisor | Estado | PR |
+| :---: | :--- | :--- | :--- | :--- | :---: | :---: |
+| **T01** | `organizacion/asignaciones` | Juan Ignacio | `260110464-collab` | Ximena Gress | ✅ Integrada | https://github.com/JeesieGress-ITSOEH/Proyecto_1A/pull/1 |
+| **T02** | `estructura/base` | Juan Ignacio | `260110464-collab` | Alexander Martin | ✅ Integrada | https://github.com/JeesieGress-ITSOEH/Proyecto_1A/pull/2 |
+| **T03** | `web/planteamiento` | Alexander Martin | `AlexF4-afk` | Juan Ignacio | ✅ Integrada | https://github.com/JeesieGress-ITSOEH/Proyecto_1A/pull/3 |
+| **T04** | `web/metodologia` | Francisco Neria | `FranciscoND521` | Alexander Martin | ✅ Integrada | https://github.com/JeesieGress-ITSOEH/Proyecto_1A/pull/4 |
+| **T05** | `web/integrantes` | Francisco Neria | `FranciscoND521` | Ximena Gress | ✅ Integrada | https://github.com/JeesieGress-ITSOEH/Proyecto_1A/pull/5 |
+| **T06** | `java/problema-1` | Alexander Martin | `AlexF4-afk` | Francisco Neria | ✅ Integrada | https://github.com/JeesieGress-ITSOEH/Proyecto_1A/pull/7 |
+| **T07** | `docs/problema-1` | Ximena Gress | `JeesieGress-ITSOEH` | Alexander Martin | ✅ Integrada | https://github.com/JeesieGress-ITSOEH/Proyecto_1A/pull/8 |
+| **T08** | `pruebas/problema-1` | Ximena Gress | `JeesieGress-ITSOEH` | Francisco Neria |  | — |
+| **T09** | `java/problema-2` | Francisco Neria | `FranciscoND521` | Juan Ignacio | ✅ Integrada | — |
+| **T10** | `docs/problema-2` | Juan Ignacio | `260110464-collab` | Francisco Neria | ✅ Integrada | — |
+| **T11** | `pruebas/problema-2` | Alexander Martin | `AlexF4-afk` | Juan Ignacio | ⏳ Pendiente | — |
+| **T12** | `web/resultados` | Ximena Gress | `JeesieGress-ITSOEH` | Juan Ignacio | ⏳ Pendiente | https://github.com/260110464-collab/proyecto_1A/pull/13 |
+| **T13** | `web/estilos` | Ximena Gress | `JeesieGress-ITSOEH` | Alexander Martin | ⏳ Pendiente | — |
+| **T14** | `docs/presentacion` | Alexander & Francisco | `AlexF4-afk` | Ximena Gress | ⏳ Pendiente | — |
+| **T15** | `docs/portada-repo` | Juan Ignacio | `260110464-collab` | Ximena Gress | ⏳ Pendiente | — |
+| **T16** | `revision/final` | Todo el equipo | `JeesieGress-ITSOEH` | Cruzada (Equipo) | ⏳ Pendiente | — |
+
+---
+
+### 📝 Descripción de Actividades
+
+| ID | Descripción de la Actividad |
+| :---: | :--- |
+| **T01** | Crear `TAREAS.md`, acordar responsables y revisores e incorporar la guía en `docs/`. |
+| **T02** | Crear archivos base, `.gitignore` e `index.html` mínimo. |
+| **T03** | Completar título, objetivo y problemática. |
+| **T04** | Explicar análisis, programación, pruebas y colaboración. |
+| **T05** | Agregar integrantes, matrículas, correos, fotografías y páginas personales. |
+| **T06** | Agregar solución Java del problema 1 y comprobar su ejecución. |
+| **T07** | Completar README del problema 1 con ejemplo e instrucciones. |
+| **T08** | Ejecutar diez pruebas del problema 1 y registrar resultados. |
+| **T09** | Agregar solución Java del problema 2 y comprobar su ejecución. |
+| **T10** | Completar README del problema 2 con ejemplo e instrucciones. |
+| **T11** | Ejecutar diez pruebas del problema 2 y registrar resultados. |
+| **T12** | Agregar análisis de resultados y conclusión de ambos problemas. |
+| **T13** | Completar CSS y revisar enlaces e imágenes. |
+| **T14** | Preparar presentación final y ensayar exposición de doce minutos. |
+| **T15** | Completar `README.md` con resumen, integrantes y enlaces. |
+| **T16** | Revisar entrega completa y documentar revisión final. |
+
+---
+
+### 📊 Resumen General
+
+* **Total de tareas:** 16
+* **Integradas:** 2
+* **Pendientes:** 14
+* **Integrantes:** 4
+* **Estado del proyecto:** `EN PROCESO`
