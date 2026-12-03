@@ -13,9 +13,9 @@ A continuación se presenta el equipo de desarrollo, sus credenciales académica
 | Nombre Completo | Matrícula | Correo Institucional | Usuario GitHub | Página Personal |
 | :--- | :---: | :--- | :---: | :---: |
 | **Alexander Martin San Roman** | 260110364 | 260110364@itsoeh.edu.mx | [@AlexF4-afk](https://github.com/AlexF4-afk) | [Ver página](https://alexf4-afk.github.io/pagina-personal/) |
-| **Francisco Neria Diaz** | [Matrícula] | [Correo]@itsoeh.edu.mx | [@FranciscoND521](https://github.com/FranciscoND521) | [Ver página](https://franciscond521.github.io/pagina-personal/) |
-| **Juan Ignacio Cruz Diaz** | [Matrícula] | [Correo]@itsoeh.edu.mx | [@260110464-collab](https://github.com/260110464-collab) | [Ver página](https://260110464-collab.github.io/pagina-personal/) |
-| **Ximena Jeesie Gress Martinez** | [Matrícula] | [Correo]@itsoeh.edu.mx | [@JeesieGress-ITSOEH](https://github.com/JeesieGress-ITSOEH) | [Ver página](https://jeesiegress-itsoeh.github.io/pagina-personal/) |
+| **Francisco Neria Diaz** | 260110521 | 260110521@itsoeh.edu.mx | [@FranciscoND521](https://github.com/FranciscoND521) | [Ver página](https://franciscond521.github.io/pagina-personal/) |
+| **Juan Ignacio Cruz Diaz** | 260110464 | 260110464@itsoeh.edu.mx | [@260110464-collab](https://github.com/260110464-collab) | [Ver página](https://260110464-collab.github.io/pagina-personal/) |
+| **Ximena Jeesie Gress Martinez** | 260110834 | 260110834@itsoeh.edu.mx | [@JeesieGress-ITSOEH](https://github.com/JeesieGress-ITSOEH) | [Ver página](https://jeesiegress-itsoeh.github.io/pagina-personal/) |
 
 *(Actualizar usuarios/enlaces según corresponda).*
 
@@ -25,7 +25,7 @@ A continuación se presenta el equipo de desarrollo, sus credenciales académica
 
 La documentación general del proyecto (planteamiento, objetivos, problemática, metodología colaborativa y análisis de resultados) se encuentra publicada a través de **GitHub Pages**:
 
-* 🔗 **Sitio Web Oficial:** [Página del Proyecto Integrador](https://jeesiegress-itsoeh.github.io/Proyecto_1A/)
+* 🔗 **Sitio Web Oficial:** [Página del Proyecto Integrador](https://github.com/JeesieGress-ITSOEH/Proyecto_1A)
 
 ---
 
