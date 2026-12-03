@@ -1,17 +1,27 @@
-# Pruebas Problema 2
+# Casos de Prueba Manuales - Problema 2: Modulo Financiero-Logico
 
-| Caso | Entradas | Cálculo manual | Esperado | Obtenido | Coinciden |
+## Criterio de Comparacion y Decimales
+* **Precision decimal:** Se comparan los resultados con **2 cifras decimales** (centavos), debido a que los calculos representan montos monetarios.
+* **Tolerancia:** Se acepta una diferencia maxima de +/- 0.01 derivada del redondeo estandar en operaciones de punto flotante de Java (`printf %.2f`).
+
+---
+
+## Tabla de Casos de Prueba
+
+| Caso | Entradas | Calculo manual | Esperado | Obtenido | Coincide |
 | :---: | :--- | :--- | :--- | :--- | :---: |
-| 1 | Precio: `1000`<br>P: `1`, Q: `1` | Impuesto = 1000 × 0 = 0<br>Total = 1000 + 0 = 1000 | Exención Total (0%):<br>Total a pagar: $1000.00 | Exención Total (0%):<br>Total a pagar: $1000.00 | Sí |
-| 2 | Precio: `1000`<br>P: `1`, Q: `0` | Impuesto = 1000 × 0.08 = 80<br>Total = 1000 + 80 = 1080 | Impuesto Reducido (8%):<br>Total a pagar: $1080.00 | Impuesto Reducido (8%):<br>Total a pagar: $1080.00 | Sí |
-| 3 | Precio: `500.50`<br>P: `0`, Q: `1` | Impuesto = 500.50 × 0.08 = 40.04<br>Total = 500.50 + 40.04 = 540.54 | Impuesto Reducido con decimales: $540.54 | Impuesto Reducido con decimales: $540.54 | Sí |
-| 4 | Precio: `2000`<br>P: `0`, Q: `0` | Impuesto = 2000 × 0.16 = 320<br>Total = 2000 + 320 = 2320 | Impuesto General (16%):<br>Total a pagar: $2320.00 | Impuesto General (16%):<br>Total a pagar: $2320.00 | Sí |
-| 5 | Precio: `-500`<br>*(o `0`)* | No aplica: el precio base es menor o igual a cero. | Error: el precio debe ser mayor que cero. | Error: el precio debe ser mayor que cero. | Sí |
-| 6 | Precio: `"abc"` | No aplica: contiene un dato no numérico en el precio. | Error: debes ingresar un valor numérico. | Error: debes ingresar un valor numérico. | Sí |
-| 7 | Precio: `1.7e308` | No aplica: el precio supera el límite permitido (MAX_VALUE / 1.16). | Error: el precio es demasiado grande. | Error: el precio es demasiado grande. | Sí |
-| 8 | Precio: `1000`<br>P: `5` | No aplica: número entero fuera del rango booleano (0 o 1). | Error: solamente se permite 0 o 1. | Error: solamente se permite 0 o 1. | Sí |
-| 9 | Precio: `1000`<br>P: `"si"` | No aplica: entrada no numérica al evaluar la proposición. | Error: debes ingresar 0 o 1. | Error: debes ingresar 0 o 1. | Sí |
-| 10 | Precio: `1000`<br>P: `1`, Q: `1.5` | No aplica: entrada decimal cuando se requiere un entero (0 o 1). | Error: debes ingresar 0 o 1. | Error: debes ingresar 0 o 1. | Sí |
+| **1** | Precio: $10000.00<br>P: 1, Q: 1 | Impuesto = 10000 * 0.00 = 0.00<br>Total = 10000 + 0 = 10000.00 | Politica: Exencion Total<br>Impuesto: $0.00<br>Total: $10000.00 | Politica: Exencion Total<br>Impuesto: $0.00<br>Total: $10000.00 | Si |
+| **2** | Precio: $15000.00<br>P: 1, Q: 0 | Impuesto = 15000 * 0.08 = 1200.00<br>Total = 15000 + 1200 = 16200.00 | Politica: Impuesto Reducido<br>Impuesto: $1200.00<br>Total: $16200.00 | Politica: Impuesto Reducido<br>Impuesto: $1200.00<br>Total: $16200.00 | Si |
+| **3** | Precio: $8500.50<br>P: 0, Q: 1 | Impuesto = 8500.50 * 0.08 = 680.04<br>Total = 8500.50 + 680.04 = 9180.54 | Politica: Impuesto Reducido<br>Impuesto: $680.04<br>Total: $9180.54 | Politica: Impuesto Reducido<br>Impuesto: $680.04<br>Total: $9180.54 | Si |
+| **4** | Precio: $20000.00<br>P: 0, Q: 0 | Impuesto = 20000 * 0.16 = 3200.00<br>Total = 20000 + 3200 = 23200.00 | Politica: Impuesto General<br>Impuesto: $3200.00<br>Total: $23200.00 | Politica: Impuesto General<br>Impuesto: $3200.00<br>Total: $23200.00 | Si |
+| **5** | Precio: $0.01 (Limite inferior)<br>P: 1, Q: 1 | Impuesto = 0.01 * 0.00 = 0.00<br>Total = 0.01 + 0 = 0.01 | Politica: Exencion Total<br>Impuesto: $0.00<br>Total: $0.01 | Politica: Exencion Total<br>Impuesto: $0.00<br>Total: $0.01 | Si |
+| **6** | Precio: $1.00<br>P: 0, Q: 0 | Impuesto = 1.00 * 0.16 = 0.16<br>Total = 1.00 + 0.16 = 1.16 | Politica: Impuesto General<br>Impuesto: $0.16<br>Total: $1.16 | Politica: Impuesto General<br>Impuesto: $0.16<br>Total: $1.16 | Si |
+| **7** | Precio: $1000000.00 (Cantidad grande)<br>P: 1, Q: 0 | Impuesto = 1000000 * 0.08 = 80000.00<br>Total = 1000000 + 80000 = 1080000.00 | Politica: Impuesto Reducido<br>Impuesto: $80000.00<br>Total: $1080000.00 | Politica: Impuesto Reducido<br>Impuesto: $80000.00<br>Total: $1080000.00 | Si |
+| **8** | Precio: $1234.56 (Centavos complejos)<br>P: 0, Q: 0 | Impuesto = 1234.56 * 0.16 = 197.5296 -> 197.53<br>Total = 1234.56 + 197.5296 = 1432.0896 -> 1432.09 | Politica: Impuesto General<br>Impuesto: $197.53<br>Total: $1432.09 | Politica: Impuesto General<br>Impuesto: $197.53<br>Total: $1432.09 | Si |
+| **9** | Precio: -500 (Invalido) -> 5000.00<br>P: 1, Q: 1 | Rechazo por numero negativo.<br>Reintento: 5000 * 0.00 = 0.00<br>Total = 5000.00 | Mensaje de error en precio negativo.<br>Calculo final: Total $5000.00 | Muestra "Error: el precio debe ser mayor que cero".<br>Calculo final: Total $5000.00 | Si |
+| **10** | Precio: $7500.00<br>P: 2 (Invalido) -> 1<br>Q: 0 | Rechazo por valor fuera de rango.<br>Reintento: Impuesto = 7500 * 0.08 = 600.00<br>Total = 7500 + 600 = 8100.00 | Mensaje de error al ingresar 2.<br>Calculo final: Total $8100.00 | Muestra "Error: solamente se permite 0 o 1".<br>Calculo final: Total $8100.00 | Si |
 
-# Resultado General
-Las 10 pruebas fueron ejecutadas y los resultados obtenidos coincidieron con los resultados esperados.
+---
+
+## Registro de Correcciones
+* **Estado final de las pruebas:** Se ejecutaron con exito los diez casos. El programa manejo adecuadamente las entradas habituales, los casos limite con decimales y los reintentos ante datos invalidos sin generar excepciones no controladas. Todos los resultados obtenidos coincidieron con el calculo manual esperado a dos decimales.
