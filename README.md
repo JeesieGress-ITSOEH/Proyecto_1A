@@ -17,7 +17,6 @@ A continuación se presenta el equipo de desarrollo, sus credenciales académica
 | **Juan Ignacio Cruz Diaz** | 260110464 | 260110464@itsoeh.edu.mx | [@260110464-collab](https://github.com/260110464-collab) | [Ver página](https://260110464-collab.github.io/pagina-personal/) |
 | **Ximena Jeesie Gress Martinez** | 260110834 | 260110834@itsoeh.edu.mx | [@JeesieGress-ITSOEH](https://github.com/JeesieGress-ITSOEH) | [Ver página](https://jeesiegress-itsoeh.github.io/pagina-personal/) |
 
-*(Actualizar usuarios/enlaces según corresponda).*
 
 ---
 
@@ -25,7 +24,7 @@ A continuación se presenta el equipo de desarrollo, sus credenciales académica
 
 La documentación general del proyecto (planteamiento, objetivos, problemática, metodología colaborativa y análisis de resultados) se encuentra publicada a través de **GitHub Pages**:
 
-* 🔗 **Sitio Web Oficial:** [Página del Proyecto Integrador](https://github.com/JeesieGress-ITSOEH/Proyecto_1A)
+* 🔗 **Sitio Web Oficial:** [Página del Proyecto Integrador](https://jeesiegress-itsoeh.github.io/Proyecto_1A/)
 
 ---
 
@@ -49,6 +48,6 @@ Automatización de la política fiscal aplicable (Exención Total 0%, Impuesto R
 
 ## 📂 Material de Exposición y Gestión
 
-* 📑 **Registro de Tareas y Evidencia:** [TAREAS.md](TAREAS.md) *(Registro de responsables, estados y Pull Requests).*
-* 📽️ **Presentación Ejecutiva:** [presentacion.pdf](presentacion/presentacion.pdf) *(Diapositivas oficiales para la exposición de 12 minutos).*
+* 📑 **Registro de Tareas y Evidencia:** [TAREAS.md](TAREAS.md)
+* 📽️ **Presentación Ejecutiva:** [presentacion.pdf](presentacion/presentacion.pdf)
 * 📋 **Guía Oficial de la Actividad:** [docs/guia-actividad.docx](docs/guia-actividad.docx)
