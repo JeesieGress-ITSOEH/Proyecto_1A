@@ -6,7 +6,31 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Proyecto Integrador TIC - ITSOEH</title>
     <link rel="stylesheet" href="css/estilos.css">
+
+    <style>
+        .foto-integrante {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 50%;
+            display: block;
+            margin: 0 auto;
+        }
+
+        #integrantes table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        #integrantes th,
+        #integrantes td {
+            text-align: center;
+            vertical-align: middle;
+            padding: 12px;
+        }
+    </style>
 </head>
+
 <body>
 
     <header>
@@ -14,122 +38,202 @@
     </header>
 
     <main>
+
         <section id="objetivo-general">
             <h2>Objetivo general</h2>
             <p>
-            Desarrollar dos módulos de software mediante el lenguaje
-            de programación Java, que permitan resolver problemas
-            geométricos y financiero-lógicos mediante el procesamiento
-            de datos, la aplicación de operaciones matemáticas y
-            condiciones lógicas, obteniendo resultados claros y precisos.
-</p>
+                Desarrollar dos módulos de software mediante el lenguaje
+                de programación Java, que permitan resolver problemas
+                geométricos y financiero-lógicos mediante el procesamiento
+                de datos, la aplicación de operaciones matemáticas y
+                condiciones lógicas, obteniendo resultados claros y precisos.
+            </p>
         </section>
+
         <section id="planteamiento">
-    <h2>Planteamiento del problema</h2>
-    <p>
-        En el desarrollo de soluciones informáticas es importante contar
-        con herramientas que permitan procesar datos, realizar operaciones
-        matemáticas y aplicar condiciones lógicas de manera ordenada y precisa.
-        Sin embargo, cuando estos procedimientos se realizan manualmente,
-        pueden presentarse errores en los cálculos, dificultades para interpretar
-        los resultados y pérdida de tiempo.
-    </p>
-    <p>
-        Ante esta situación, se plantea el desarrollo de un sistema integrador
-        en Java que reúna dos módulos independientes. El primero, de tipo
-        geométrico-vectorial, permitirá calcular la distancia entre dos puntos
-        a partir de sus coordenadas cartesianas. El segundo, de tipo
-        financiero-lógico, permitirá determinar un porcentaje de impuesto
-        de acuerdo con determinadas condiciones lógicas y calcular el importe
-        correspondiente.
-    </p>
-    <p>
-        El problema consiste en diseñar e implementar ambos módulos mediante
-        algoritmos que reciban datos, realicen los procedimientos correspondientes
-        y presenten resultados comprensibles, aplicando los conocimientos de
-        programación, matemáticas y lógica adquiridos durante la formación académica.
-    </p>
-    </section>
+            <h2>Planteamiento del problema</h2>
+
+            <p>
+                En el desarrollo de soluciones informáticas es importante contar
+                con herramientas que permitan procesar datos, realizar operaciones
+                matemáticas y aplicar condiciones lógicas de manera ordenada y precisa.
+                Sin embargo, cuando estos procedimientos se realizan manualmente,
+                pueden presentarse errores en los cálculos, dificultades para interpretar
+                los resultados y pérdida de tiempo.
+            </p>
+
+            <p>
+                Ante esta situación, se plantea el desarrollo de un sistema integrador
+                en Java que reúna dos módulos independientes. El primero, de tipo
+                geométrico-vectorial, permitirá calcular la distancia entre dos puntos
+                a partir de sus coordenadas cartesianas. El segundo, de tipo
+                financiero-lógico, permitirá determinar un porcentaje de impuesto
+                de acuerdo con determinadas condiciones lógicas y calcular el importe
+                correspondiente.
+            </p>
+
+            <p>
+                El problema consiste en diseñar e implementar ambos módulos mediante
+                algoritmos que reciban datos, realicen los procedimientos correspondientes
+                y presenten resultados comprensibles, aplicando los conocimientos de
+                programación, matemáticas y lógica adquiridos durante la formación académica.
+            </p>
+        </section>
+
         <section id="metodologia">
-            <h2>Metodologia</h2>
-             <p>
-            Para el desarrollo de este proyecto integrador implementamos una metodología de trabajo 
-            colaborativa dividida en cuatro fases principales:
-        </p>
-        <ul>
-            <li>
-                <strong>1. Análisis del problema:</strong> Se revisaron los enunciados asignados para 
-                identificar las entradas requeridas, los tipos de datos, las restricciones o casos límite, 
-                las fórmulas matemáticas necesarias y las salidas esperadas antes de escribir código.
-            </li>
-            <li>
-                <strong>2. Programación en Java:</strong> Se codificaron las soluciones en lenguaje Java 
-                aplicando buenas prácticas de legibilidad, estructuras de control adecuadas y documentación 
-                interna mediante comentarios que explican el propósito y las decisiones del algoritmo.
-            </li>
-            <li>
-                <strong>3. Pruebas manuales y verificación:</strong> Para cada problema se diseñaron diez 
-                casos de prueba manuales (incluyendo valores habituales, límites y casos especiales). Se 
-                realizó primero el cálculo manual esperado y posteriormente se contrastó con el resultado 
-                arrojado por el programa para validar su exactitud.
-            </li>
-            <li>
-                <strong>4. Colaboración con Git y GitHub:</strong> El trabajo se organizó mediante el 
-                control de versiones en el repositorio <code>proyecto-1a</code>. Cada integrante desarrolló 
-                sus entregables en ramas específicas por tarea, integrando los cambios a la rama principal 
-                mediante <em>Pull Requests</em> revisados y aprobados por otro compañero del equipo.
-            </li>
-        </ul>
+            <h2>Metodología: modelo de las 6D</h2>
+
+            <p>
+                Para el desarrollo del Proyecto Integrador se utilizó el modelo
+                de las 6D, una metodología organizada en seis fases secuenciales
+                que permiten transformar una idea en un programa funcional.
+                Cada fase representa una etapa del proceso de desarrollo de los
+                dos módulos realizados en lenguaje Java.
+            </p>
+
+            <ol>
+                <li>
+                    <strong>Descripción del problema:</strong>
+                    Se delimitaron los problemas que se necesitaban resolver
+                    mediante los dos módulos. Se identificaron las entradas
+                    requeridas y las salidas esperadas. En el módulo
+                    geométrico-vectorial se estableció el cálculo de la distancia
+                    entre dos puntos, mientras que en el financiero-lógico se
+                    definió el cálculo de impuestos según las condiciones P y Q.
+                </li>
+
+                <li>
+                    <strong>Definición de la solución:</strong>
+                    Se especificó lo que debía realizar cada módulo, los datos
+                    necesarios y los recursos para desarrollar los programas.
+                    Se determinaron las operaciones matemáticas, las condiciones
+                    lógicas y las validaciones necesarias para procesar
+                    correctamente la información.
+                </li>
+
+                <li>
+                    <strong>Diseño de la solución:</strong>
+                    Se planificó la estructura de los algoritmos y los
+                    procedimientos que permitirían resolver cada problema.
+                    Se organizaron las entradas, los procesos y las salidas,
+                    utilizando la lógica de programación y la representación
+                    de los pasos necesarios antes de escribir el código.
+                </li>
+
+                <li>
+                    <strong>Desarrollo de la solución:</strong>
+                    Se implementaron los dos módulos mediante el lenguaje
+                    de programación Java. Se estructuraron los archivos del
+                    proyecto y se incorporaron las operaciones matemáticas,
+                    condiciones lógicas y validaciones correspondientes
+                    a cada problema.
+                </li>
+
+                <li>
+                    <strong>Depuración y pruebas:</strong>
+                    Se ejecutaron los programas para identificar posibles
+                    errores y comprobar su funcionamiento. Se realizaron
+                    diez casos de prueba por cada módulo, comparando las
+                    entradas, los procesos y las salidas esperadas con los
+                    resultados obtenidos. En total se verificaron veinte
+                    casos de prueba.
+                </li>
+
+                <li>
+                    <strong>Documentación:</strong>
+                    Se elaboraron los documentos correspondientes para
+                    describir los problemas, las soluciones implementadas
+                    y los casos de prueba. También se organizó el trabajo
+                    en el repositorio de GitHub, respaldando los archivos
+                    del proyecto y registrando los avances realizados
+                    por los integrantes.
+                </li>
+            </ol>
         </section>
 
         <section id="integrantes">
             <h2>Integrantes del equipo</h2>
-        <table>
-        <thead>
-    <tr>
-        <th>Matrícula</th>
-        <th>Nombre completo</th>
-        <th>Correo institucional</th>
-        <th>Usuario de GitHub</th>
-        <th>Página personal</th>
-    </tr>
-</thead>
 
-<tbody>
-    <tr>
-        <td>260110464</td>
-        <td>Cruz Díaz Juan Ignacio</td>
-        <td>260110464@itsoeh.edu.mx</td>
-        <td>260110464-collab</td>
-        <td><a href="https://260110464-collab.github.io/pagina-personal/">Ver perfil</a></td>
-    </tr>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Fotografía</th>
+                        <th>Matrícula</th>
+                        <th>Nombre completo</th>
+                        <th>Correo institucional</th>
+                        <th>Usuario de GitHub</th>
+                        <th>Página personal</th>
+                    </tr>
+                </thead>
 
-    <tr>
-        <td>260110834</td>
-        <td>Gress Martinez Ximena Jeesie</td>
-        <td>260110834@itsoeh.edu.mx</td>
-        <td>JeesieGress-ITSOEH</td>
-        <td><a href="https://jeesiegress-itsoeh.github.io/pagina-personal/">Ver perfil</a></td>
-    </tr>
+                <tbody>
+                    <tr>
+                        <td>
+                            <img src="img/integrantes/juan-ignacio.jpeg"
+                                 alt="Fotografía de Juan Ignacio"
+                                 class="foto-integrante">
+                        </td>
+                        <td>260110464</td>
+                        <td>Cruz Díaz Juan Ignacio</td>
+                        <td>260110464@itsoeh.edu.mx</td>
+                        <td>260110464-collab</td>
+                        <td>
+                            <a href="https://260110464-collab.github.io/pagina-personal/"
+                               target="_blank">Ver perfil</a>
+                        </td>
+                    </tr>
 
-    <tr>
-        <td>260110364</td>
-        <td>Martin San Roman Alexander</td>
-        <td>260110364@itsoeh.edu.mx</td>
-        <td>AlexF4-afk</td>
-        <td><a href="https://alexf4-afk.github.io/pagina-personal/">Ver perfil</a></td>
-    </tr>
+                    <tr>
+                        <td>
+                            <img src="img/integrantes/ximena-jeesie.jpeg"
+                                 alt="Fotografía de Ximena Jeesie"
+                                 class="foto-integrante">
+                        </td>
+                        <td>260110834</td>
+                        <td>Gress Martinez Ximena Jeesie</td>
+                        <td>260110834@itsoeh.edu.mx</td>
+                        <td>JeesieGress-ITSOEH</td>
+                        <td>
+                            <a href="https://jeesiegress-itsoeh.github.io/pagina-personal/"
+                               target="_blank">Ver perfil</a>
+                        </td>
+                    </tr>
 
-    <tr>
-        <td>260110521</td>
-        <td>Neria Diaz Francisco</td>
-        <td>260110521@itsoeh.edu.mx</td>
-        <td>FranciscoND521</td>
-        <td><a href="https://franciscond521.github.io/pagina-personal/">Ver perfil</a></td>
-    </tr>
-</tbody>
-        </table>
+                    <tr>
+                        <td>
+                            <img src="img/integrantes/alexander-martin.jpeg"
+                                 alt="Fotografía de Alexander"
+                                 class="foto-integrante">
+                        </td>
+                        <td>260110364</td>
+                        <td>Martin San Roman Alexander</td>
+                        <td>260110364@itsoeh.edu.mx</td>
+                        <td>AlexF4-afk</td>
+                        <td>
+                            <a href="https://alexf4-afk.github.io/pagina-personal/"
+                               target="_blank">Ver perfil</a>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <img src="img/integrantes/francisco-neria.jpeg"
+                                 alt="Fotografía de Francisco"
+                                 class="foto-integrante">
+                        </td>
+                        <td>260110521</td>
+                        <td>Neria Diaz Francisco</td>
+                        <td>260110521@itsoeh.edu.mx</td>
+                        <td>FranciscoND521</td>
+                        <td>
+                            <a href="https://franciscond521.github.io/pagina-personal/"
+                               target="_blank">Ver perfil</a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
         </section>
+
         <section id="resultados">
             <h2>Análisis de resultados</h2>
 
@@ -233,3 +337,4 @@
 
 </body>
 </html>
+
