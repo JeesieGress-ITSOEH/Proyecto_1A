@@ -44,15 +44,15 @@
 | **T05** | `web/integrantes` | Francisco Neria | `FranciscoND521` | Ximena Gress | ✅ Integrada | https://github.com/JeesieGress-ITSOEH/Proyecto_1A/pull/5 |
 | **T06** | `java/problema-1` | Alexander Martin | `AlexF4-afk` | Francisco Neria | ✅ Integrada | https://github.com/JeesieGress-ITSOEH/Proyecto_1A/pull/7 |
 | **T07** | `docs/problema-1` | Ximena Gress | `JeesieGress-ITSOEH` | Alexander Martin | ✅ Integrada | https://github.com/JeesieGress-ITSOEH/Proyecto_1A/pull/8 |
-| **T08** | `pruebas/problema-1` | Ximena Gress | `JeesieGress-ITSOEH` | Francisco Neria |  | — |
-| **T09** | `java/problema-2` | Francisco Neria | `FranciscoND521` | Juan Ignacio | ✅ Integrada | — |
-| **T10** | `docs/problema-2` | Juan Ignacio | `260110464-collab` | Francisco Neria | ✅ Integrada | — |
-| **T11** | `pruebas/problema-2` | Alexander Martin | `AlexF4-afk` | Juan Ignacio | ⏳ Pendiente | — |
-| **T12** | `web/resultados` | Ximena Gress | `JeesieGress-ITSOEH` | Juan Ignacio | ⏳ Pendiente | https://github.com/260110464-collab/proyecto_1A/pull/13 |
-| **T13** | `web/estilos` | Ximena Gress | `JeesieGress-ITSOEH` | Alexander Martin | ⏳ Pendiente | — |
-| **T14** | `docs/presentacion` | Alexander & Francisco | `AlexF4-afk` | Ximena Gress | ⏳ Pendiente | — |
-| **T15** | `docs/portada-repo` | Juan Ignacio | `260110464-collab` | Ximena Gress | ⏳ Pendiente | — |
-| **T16** | `revision/final` | Todo el equipo | `JeesieGress-ITSOEH` | Cruzada (Equipo) | ⏳ Pendiente | — |
+| **T08** | `pruebas/problema-1` | Ximena Gress | `JeesieGress-ITSOEH` | Francisco Neria |  ✅ Integrada | https://github.com/JeesieGress-ITSOEH/Proyecto_1A/pull/9 |
+| **T09** | `java/problema-2` | Francisco Neria | `FranciscoND521` | Juan Ignacio | ✅ Integrada | https://github.com/JeesieGress-ITSOEH/Proyecto_1A/pull/10 |
+| **T10** | `docs/problema-2` | Juan Ignacio | `260110464-collab` | Francisco Neria | ✅ Integrada | https://github.com/JeesieGress-ITSOEH/Proyecto_1A/pull/11 |
+| **T11** | `pruebas/problema-2` | Alexander Martin | `AlexF4-afk` | Juan Ignacio |  ✅ Integrada | https://github.com/JeesieGress-ITSOEH/Proyecto_1A/pull12 |
+| **T12** | `web/resultados` | Ximena Gress | `JeesieGress-ITSOEH` | Juan Ignacio |  ✅ Integrada | https://github.com/260110464-collab/proyecto_1A/pull/13 |
+| **T13** | `web/estilos` | Ximena Gress | `JeesieGress-ITSOEH` | Alexander Martin |  ✅ Integrada | https://github.com/JeesieGress-ITSOEH/Proyecto_1A/pull/14 |
+| **T14** | `docs/presentacion` | Alexander & Francisco | `AlexF4-afk` | Ximena Gress |  ✅ Integrada | https://github.com/JeesieGress-ITSOEH/Proyecto_1A/pull/15 |
+| **T15** | `docs/portada-repo` | Juan Ignacio | `260110464-collab` | Ximena Gress |  ✅ Integrada | https://github.com/JeesieGress-ITSOEH/Proyecto_1A/pull/17 |
+| **T16** | `revision/final` | Todo el equipo | `JeesieGress-ITSOEH` | Cruzada (Equipo) |  ✅ Integrada | https://github.com/JeesieGress-ITSOEH/Proyecto_1A/pull/19 |
 
 ---
 
@@ -81,8 +81,8 @@
 
 ### 📊 Resumen General
 
-* **Total de tareas:** 16
-* **Integradas:** 2
-* **Pendientes:** 14
-* **Integrantes:** 4
-* **Estado del proyecto:** `EN PROCESO`
+- **Total de tareas:** 16
+- **Integradas:** 16
+- **Pendientes:** 0
+- **Integrantes:** 4
+- **Estado del proyecto:** `REVISIÓN FINAL`
